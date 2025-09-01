@@ -1,0 +1,3 @@
+# Bypass Jekyll processing for GitHub Pages
+# This file tells GitHub Pages to serve the site as static files
+# without running Jekyll processing
