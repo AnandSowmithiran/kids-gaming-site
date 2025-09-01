@@ -1,0 +1,104 @@
+{
+    "title": "Kids Gaming Site",
+    "tagline": "Where Learning Meets Fun!",
+    "description": "Educational games designed specifically for kids aged 10-15",
+    "countdownTarget": "2025-12-25T00:00:00",
+    "countdownTitle": "Christmas Game Launch!",
+    "games": [
+        {
+            "id": 1,
+            "name": "Math Adventure",
+            "description": "Explore a magical world while solving exciting math puzzles and challenges!",
+            "difficulty": "Easy",
+            "category": "Math",
+            "ageGroup": "10-12",
+            "thumbnail": "https://via.placeholder.com/300x200/4CAF50/FFFFFF?text=Math+Adventure",
+            "url": "https://example.com/math-adventure",
+            "rating": 4.8,
+            "players": "Single Player"
+        },
+        {
+            "id": 2,
+            "name": "Word Quest",
+            "description": "Build your vocabulary and spelling skills in this exciting word adventure game!",
+            "difficulty": "Medium",
+            "category": "Language",
+            "ageGroup": "11-14",
+            "thumbnail": "https://via.placeholder.com/300x200/FF6B6B/FFFFFF?text=Word+Quest",
+            "url": "https://example.com/word-quest",
+            "rating": 4.6,
+            "players": "Single/Multi Player"
+        },
+        {
+            "id": 3,
+            "name": "Science Lab",
+            "description": "Conduct virtual experiments and discover the wonders of science!",
+            "difficulty": "Hard",
+            "category": "Science",
+            "ageGroup": "12-15",
+            "thumbnail": "https://via.placeholder.com/300x200/17A2B8/FFFFFF?text=Science+Lab",
+            "url": "https://example.com/science-lab",
+            "rating": 4.9,
+            "players": "Single Player"
+        },
+        {
+            "id": 4,
+            "name": "Geography Explorer",
+            "description": "Travel around the world and learn about different countries and cultures!",
+            "difficulty": "Medium",
+            "category": "Geography",
+            "ageGroup": "10-15",
+            "thumbnail": "https://via.placeholder.com/300x200/28A745/FFFFFF?text=Geography+Explorer",
+            "url": "https://example.com/geography-explorer",
+            "rating": 4.7,
+            "players": "Single/Multi Player"
+        },
+        {
+            "id": 5,
+            "name": "Code Builders",
+            "description": "Learn programming concepts through fun, interactive coding challenges!",
+            "difficulty": "Hard",
+            "category": "Programming",
+            "ageGroup": "13-15",
+            "thumbnail": "https://via.placeholder.com/300x200/FFC107/000000?text=Code+Builders",
+            "url": "https://example.com/code-builders",
+            "rating": 4.5,
+            "players": "Single Player"
+        }
+    ],
+    "categories": [
+        {
+            "name": "Math",
+            "icon": "🔢",
+            "color": "#4CAF50"
+        },
+        {
+            "name": "Language",
+            "icon": "📚",
+            "color": "#FF6B6B"
+        },
+        {
+            "name": "Science",
+            "icon": "🔬",
+            "color": "#17A2B8"
+        },
+        {
+            "name": "Geography",
+            "icon": "🌍",
+            "color": "#28A745"
+        },
+        {
+            "name": "Programming",
+            "icon": "💻",
+            "color": "#FFC107"
+        }
+    ],
+    "features": [
+        "Educational Content",
+        "Age-Appropriate Design",
+        "Progress Tracking",
+        "Safe Environment",
+        "Multiplayer Options",
+        "Offline Mode Available"
+    ]
+}

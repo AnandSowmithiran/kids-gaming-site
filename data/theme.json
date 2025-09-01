@@ -1,0 +1,67 @@
+{
+    "colors": {
+        "primary": "#4CAF50",
+        "accent": "#FF6B6B",
+        "background": "#F8F9FA",
+        "text": "#333333",
+        "textLight": "#666666",
+        "white": "#FFFFFF",
+        "success": "#28A745",
+        "warning": "#FFC107",
+        "error": "#DC3545",
+        "info": "#17A2B8"
+    },
+    "font": {
+        "family": "'Poppins', 'Arial', sans-serif",
+        "sizes": {
+            "small": "0.875rem",
+            "base": "1rem",
+            "medium": "1.125rem",
+            "large": "1.25rem",
+            "xl": "1.5rem",
+            "xxl": "2rem",
+            "hero": "3rem"
+        },
+        "weights": {
+            "light": 300,
+            "normal": 400,
+            "medium": 500,
+            "semibold": 600,
+            "bold": 700
+        }
+    },
+    "spacing": {
+        "xs": "0.25rem",
+        "sm": "0.5rem",
+        "md": "1rem",
+        "lg": "1.5rem",
+        "xl": "2rem",
+        "xxl": "3rem"
+    },
+    "borderRadius": {
+        "small": "4px",
+        "medium": "8px",
+        "large": "12px",
+        "xl": "16px",
+        "round": "50%"
+    },
+    "shadows": {
+        "small": "0 2px 4px rgba(0, 0, 0, 0.1)",
+        "medium": "0 4px 8px rgba(0, 0, 0, 0.12)",
+        "large": "0 8px 16px rgba(0, 0, 0, 0.15)",
+        "xl": "0 12px 24px rgba(0, 0, 0, 0.18)"
+    },
+    "animations": {
+        "duration": {
+            "fast": "0.15s",
+            "normal": "0.3s",
+            "slow": "0.5s"
+        },
+        "easing": {
+            "ease": "ease",
+            "easeIn": "ease-in",
+            "easeOut": "ease-out",
+            "easeInOut": "ease-in-out"
+        }
+    }
+}
